@@ -6,15 +6,15 @@
     * Salmon
         * [[Salmon-Gravlax]]
     * Shrimp
-        * [[Boiled-Shrimp.md]]
+        * [[Boiled-Shrimp]]
 * Pork
 * Sides
-    * [[Deviled-Jalapeno-Poppers.md]]
+    * [[Deviled-Jalapeno-Poppers]]
 * Baking
     * Breads
-        * [[Banana-Bread.md]]
+        * [[Banana-Bread]]
 * Sauces
-    * [[Lemon-Dill-Cream-Sauce.md]]
+    * [[Lemon-Dill-Cream-Sauce]]
 * Drinks
-    * [[Irish-Coffee.md]]
-    * [[Dalgona-Coffee.md]]
+    * [[Irish-Coffee]]
+    * [[Dalgona-Coffee]]

@@ -1,11 +1,20 @@
 * Beef
 * Chicken
     * Wings
-        * [[Kenji-Baoked-Wings]]
+        * [[Kenji-Baked-Wings]]
 * Fish
     * Salmon
         * [[Salmon-Gravlax]]
+    * Shrimp
+        * [[Boiled-Shrimp.md]]
 * Pork
 * Sides
+    * [[Deviled-Jalapeno-Poppers.md]]
+* Baking
+    * Breads
+        * [[Banana-Bread.md]]
 * Sauces
+    * [[Lemon-Dill-Cream-Sauce.md]]
 * Drinks
+    * [[Irish-Coffee.md]]
+    * [[Dalgona-Coffee.md]]

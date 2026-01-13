@@ -1,7 +1,3 @@
 # Welcome
 
-## Beef
-
-## Chicken
-
-## Fish
+Please see the sidebar to find the recipe you're looking for!

@@ -1,8 +1,0 @@
-* [[Beef]]
-* [[Fish]]
-  * [[Salmon]]
-* [[Chicken]]
-* [[Pork]]
-* [[Sides]]
-* [[Sauces]]
-* [[Drinks]]

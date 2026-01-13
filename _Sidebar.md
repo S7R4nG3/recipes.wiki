@@ -1,6 +1,6 @@
 * [[Beef]]
 * [[Fish]]
-  * [[Fish/Salmon]]
+  * [[Salmon]]
 * [[Chicken]]
 * [[Pork]]
 * [[Sides]]

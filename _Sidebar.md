@@ -1,7 +1,7 @@
-- Beef
-- Fish
-- Chicken
-- Pork
-- Sides
-- Marinades/Sauces
-- Drinks
+- [Beef](https://github.com/S7R4nG3/recipes/wiki/Beef)
+- [Fish](https://github.com/S7R4nG3/recipes/wiki/Fish)
+- [Chicken](https://github.com/S7R4nG3/recipes/wiki/Chicken)
+- [Pork](https://github.com/S7R4nG3/recipes/wiki/Pork)
+- [Sides](https://github.com/S7R4nG3/recipes/wiki/Sides)
+- [Marinades/Sauces](https://github.com/S7R4nG3/recipes/wiki/Sauces)
+- [Drinks](https://github.com/S7R4nG3/recipes/wiki/Drinks)

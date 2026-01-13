@@ -1,6 +1,7 @@
 * [[Beef]]
 * [[Fish]]
-  * [[Salmon-Gravlax]]
+  * Salmon
+    * [[Salmon-Gravlax]]
 * [[Chicken]]
 * [[Pork]]
 * [[Sides]]

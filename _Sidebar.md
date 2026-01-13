@@ -1,0 +1,6 @@
+- Beef
+- Fish
+- Chicken
+- Pork
+- Marinades/Sauces
+- Drinks

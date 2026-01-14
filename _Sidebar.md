@@ -1,42 +1,9 @@
 * [[Home]]
-* Beef
-    * Steaks
-        * Ribeye
-            * [[Ribeye]]
-        * Skirt
-            * [[Steak-Tacos]]
-    * Casserole
-        * [[Cottage-Pie]]
-        * [[Mexican-Casserole]]
-* Chicken
-    * Breasts
-        * [[Buffalo-Chicken-Dip]]
-        * [[Chicken-Black-Bean-Soup]]
-    * Thighs
-        * [[Grilled-Chicken-Thighs]]
-    * Casseroles
-        * [[Greek-Chicken-Casserole]]
-    * Wings
-        * [[Kenji-Baked-Wings]]
-* Fish
-    * Salmon
-        * [[Salmon-Jerky]]
-        * [[Salmon-Gravlax]]
-    * Shrimp
-        * [[Boiled-Shrimp]]
-        * [[Shrimp-Scampi]]
-* Pork
-    * Belly
-        * [[Crispy-Pork-Belly-Ramen]]
-    * Chops
-        * [[Pan-Seared-Pork-Chops]]
-* Sides
-    * [[Deviled-Jalapeno-Poppers]]
-    * [[Irenes-Thanksgiving-Dressing]]
+* [[Beef]]
+* [[Chicken]]
+* [[Fish]]
+* [[Pork]]
+* [[Sides]]
 * [[Baking]]
-* Sauces
-    * [[Asada]]
-    * [[Lemon-Dill-Cream-Sauce]]
-* Drinks
-    * [[Irish-Coffee]]
-    * [[Dalgona-Coffee]]
+* [[Sauces]]
+* [[Drinks]]

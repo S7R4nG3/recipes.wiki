@@ -1,5 +1,3 @@
-# Kenji's Baked Wings
-
 All credit for this recipe belongs to [J Kenji Lopez-Alt](https://www.seriouseats.com/the-best-buffalo-wings-oven-fried-wings-recipe), I just condensed his posted recipe down into a handful of simple steps for brevity.
 
 ## Ingredients

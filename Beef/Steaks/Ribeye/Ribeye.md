@@ -4,4 +4,3 @@
 
 ## Grill
 
-## Reverse Sear

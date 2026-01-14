@@ -26,10 +26,13 @@
         * [[Boiled-Shrimp]]
         * [[Shrimp-Scampi]]
 * Pork
+    * Belly
+        * [[Crispy-Pork-Belly-Ramen]]
     * Chops
         * [[Pan-Seared-Pork-Chops]]
 * Sides
     * [[Deviled-Jalapeno-Poppers]]
+    * [[Irenes-Thanksgiving-Dressing]]
 * Baking
     * Breads
         * [[Banana-Bread]]

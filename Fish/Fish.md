@@ -1,6 +1,5 @@
 A listing of my fish recipes by seafood!
 
-* [[Home]]
 * Salmon
     * [[Salmon-Jerky]]
     * [[Salmon-Gravlax]]

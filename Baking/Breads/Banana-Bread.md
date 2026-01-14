@@ -45,9 +45,11 @@ Finally, if you fancy yourself fancy, you can warm up a slice in the microwave, 
 3. Add bananas + eggs + vanilla extract to butter/sugar mixture and mix to combine.
 4. In small bowl mix flour + baking soda + salt and stir to combine.
 5. Add dry flour mixture to wet banana mixture and mix to combine.
+
 Optional:
     - Add walnuts to mixture and mix to combine
     - Add additional 1-2oz of bourbon for flavor
+
 6. Spray loaf pan with non-stick cooking spray.
 7. Cut parchment sheet to line sides of loaf pan, fold into loaf pan using cooking spray to adhere to sides, be sure to leave tall "ears" on the parchment for easy removal after cooking.
 
@@ -56,11 +58,15 @@ Optional:
 1. Preheat oven to 350F.
 2. Add bread mixture into loaf pan.
 3. Bake for 55-60 min - ensure fully cooked by using a toothpick/skewer into center of loaf (should come out dry and clean).
+
 Optional:
     - Microwave 2 tablespoons of butter to melt (about 20secs)
     - Add 2 oz bourbon to melted butter, stir to combine
-    - Baste top of loaf with bourbon butter mixture immediately after removing from oven, repeating each time it gets dry until bourbon butter is gone
+    - Baste top of loaf with bourbon butter mixture immediately after removing from oven, repeating each time it gets dry until bourbon butter is gone.
+
 4. Let cool fully in loaf pan.
+
 Optional:
-    - This is where you can get yourself a slice, warm it in the microwave in a bowl, add a scoop of ice cream, then drizzle on maple syrup
+    - This is where you can get yourself a slice, warm it in the microwave in a bowl, add a scoop of ice cream, then drizzle on maple syrup.
+    
 5. Shovel that shit into your face...

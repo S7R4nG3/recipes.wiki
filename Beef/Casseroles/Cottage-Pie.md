@@ -51,8 +51,10 @@ Regardless, its a personal work-week favorite...
 14. Pour another glass of wine...cause what else are you doing?
 15. Add 5-6 dashes of Worchestershire sauce, soy sauce, dried thyme and sage, and season with salt + pepper to taste.
 16. Reduce mixture until thickened, and add to casserole dish - set aside to cool completely.
+
 Note:
     - Be sure you give plenty of time for the pie mixture to cool before you start making the mashed potatoes, if you try to put the hot mashed potatoes on top of the hot pie mixture, it'll mix and you won't get that nice mashed potato crust! Hot spuds on cold pie mix!
+
 17. In medium stock pot cook ready-mix potatoes to directions.
 18. Add extra 2 tablespoons butter to mashed potatoes.
 19. Preheat broiler on oven to medium.

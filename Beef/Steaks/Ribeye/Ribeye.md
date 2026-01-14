@@ -45,8 +45,10 @@ Then this magical company came out with a [Searzall](https://www.bookeranddax.co
 Likely a significantly easier and more accessible method to get a wonderful crust. Even with my own searzall, I still find myself using the grill because its just less crap I have to setup/clean.
 
 1. Set your grill on high and get the sum' bitch as ripping hot as you can.
+
 Note:
     - The goal here is to sear the crust as quickly as possible - the longer it takes, the more you're going to overcook the steak that you've already painstakingly cooked to perfection with the sous vide.
+
 2. Slap that steak on and shut the lid, don't lift it till you start seeing licks of smoke from the fat rendering.
 3. Flip and repeat.
 Note: 
@@ -54,6 +56,7 @@ Note:
 4. Add pepper to taste.
 5. Shovel that shit in your face...
 
+---
 ## Grill
 
 This is a slightly easier cooking method in terms of required equipment, but does require much more attention to prevent overcooking...

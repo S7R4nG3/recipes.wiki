@@ -1,4 +1,3 @@
-* [[Home]]
 * [[Beef]]
 * [[Chicken]]
 * [[Fish]]

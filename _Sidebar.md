@@ -33,9 +33,7 @@
 * Sides
     * [[Deviled-Jalapeno-Poppers]]
     * [[Irenes-Thanksgiving-Dressing]]
-* Baking
-    * Breads
-        * [[Banana-Bread]]
+* [[Baking]]
 * Sauces
     * [[Asada]]
     * [[Lemon-Dill-Cream-Sauce]]

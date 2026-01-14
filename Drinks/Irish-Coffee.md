@@ -1,4 +1,4 @@
-This is the true Irish Coffee recipe as provided by the Buena Vista Cafe in San Franscisco!
+This is the true Irish Coffee recipe as provided by the [Buena Vista Cafe](https://www.thebuenavista.com/home/home.html) in San Franscisco!
 
 Recipe makes batches of 2 irish coffees for as much as you can stand (or have ingredients for).
 

@@ -23,6 +23,7 @@ Regardless, its a personal work-week favorite...
 - 2 tablespoons butter
 - 2 teaspoons dried thyme
 - 2 teaspoons dried sage
+- 2 tablespoons soy sauce
 
 ## Prep
 
@@ -48,7 +49,7 @@ Regardless, its a personal work-week favorite...
 12. Sprinkle flour on top of mixture, stir to combine.
 13. Add generous glass of wine and beef stock to beef mixture and deglaze bottom of pan.
 14. Pour another glass of wine...cause what else are you doing?
-15. Add 5-6 dashes of Worchestershire sauce, dried thyme and sage, and season with salt + pepper to taste.
+15. Add 5-6 dashes of Worchestershire sauce, soy sauce, dried thyme and sage, and season with salt + pepper to taste.
 16. Reduce mixture until thickened, and add to casserole dish - set aside to cool completely.
 Note:
     - Be sure you give plenty of time for the pie mixture to cool before you start making the mashed potatoes, if you try to put the hot mashed potatoes on top of the hot pie mixture, it'll mix and you won't get that nice mashed potato crust! Hot spuds on cold pie mix!

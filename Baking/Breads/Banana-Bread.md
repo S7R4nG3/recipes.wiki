@@ -33,6 +33,11 @@ Additionally, I like walnuts in my banana bread, I think they give a nice textur
 
 - ~1 cup walnuts
 
+Finally, if you fancy yourself fancy, you can warm up a slice in the microwave, add a scoop of good vanilla ice cream and drizzle on some authentic maple syrup to blow your damn mind...
+
+- 1 pint good vanilla ice cream
+- 1 bottle authentic maple syrup
+
 ## Prep
 
 1. Cream the butter and sugars in a stand mixer.
@@ -56,4 +61,6 @@ Optional:
     - Add 2 oz bourbon to melted butter, stir to combine
     - Baste top of loaf with bourbon butter mixture immediately after removing from oven, repeating each time it gets dry until bourbon butter is gone
 4. Let cool fully in loaf pan.
+Optional:
+    - This is where you can get yourself a slice, warm it in the microwave in a bowl, add a scoop of ice cream, then drizzle on maple syrup
 5. Shovel that shit into your face...

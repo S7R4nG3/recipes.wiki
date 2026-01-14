@@ -1,7 +1,8 @@
 * [[Home]]
 * Beef
     * Steaks
-        * [[Ribeye]]
+        * Ribeye
+            * [[Ribeye]]
         * Skirt
             * [[Steak-Tacos]]
     * Casserole
@@ -9,7 +10,10 @@
         * [[Mexican-Casserole]]
 * Chicken
     * Breasts
+        * [[Buffalo-Chicken-Dip]]
         * [[Chicken-Black-Bean-Soup]]
+    * Casseroles
+        * [[Greek-Chicken-Casserole]]
     * Wings
         * [[Kenji-Baked-Wings]]
 * Fish
@@ -18,6 +22,7 @@
         * [[Salmon-Gravlax]]
     * Shrimp
         * [[Boiled-Shrimp]]
+        * [[Shrimp-Scampi]]
 * Pork
 * Sides
     * [[Deviled-Jalapeno-Poppers]]

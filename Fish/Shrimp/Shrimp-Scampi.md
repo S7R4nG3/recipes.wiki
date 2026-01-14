@@ -12,7 +12,7 @@ Still, its a good recipe and fairly simple.
 - 1 teaspoon tarragon
 - 1 teaspoon chives
 - Small pinch baking soda
-- Small pinch salt
+- Small pinch kosher salt
 - Red pepper flake (to taste)
 - 2 garlic cloves
 - 1 tablespoon olive oil

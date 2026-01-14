@@ -18,7 +18,7 @@ There are a variety of optional steps/ingredients here that I'll note.
 - 1/2cup white sugar
 - 1/4 cup brown sugar
 - 1 teaspoon baking soda
-- 1/2 teaspoon salt
+- 1/2 teaspoon kosher salt
 - 1 teaspoon vanilla extract
 - 1 cup flour
 - Non-Stick Cooking Spray (like Pam)

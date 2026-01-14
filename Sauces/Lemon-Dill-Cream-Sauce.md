@@ -19,5 +19,5 @@ If using this with pork chops or other protein, I like to brown the protein in t
 3. Slowly add spashes of heavy cream to mixture, stirring to combine until you get a rich "cream sauce" appearance.
 4. Reduce until sauce coaks back of spoon.
 5. Add splashes of lemon juice to balance sweetness of cream.
-6. Add salt + pepper to taste.
+6. Add kosher salt + pepper to taste.
 7. Remove from heat and add dill stirring to combine.

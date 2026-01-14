@@ -16,7 +16,7 @@ Hands down my favorite way to cook a really good steak. You cannot beat the prec
 ### Ingredients
 
 - The best damned steak you can get your hands on... nothing less than 1 in thick (or you know, whatever you have...)
-- Salt
+- Kosher Salt
 - Pepper
 
 ### Cook
@@ -70,7 +70,7 @@ This is a slightly easier cooking method in terms of required equipment, but doe
 ### Ingredients
 
 - The best damned steak you can get your hands on... nothing less than 1 in thick (or you know, whatever you have...)
-- Salt
+- Kosher Salt
 - Pepper
 
 ### Prep

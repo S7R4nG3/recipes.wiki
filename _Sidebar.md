@@ -12,6 +12,8 @@
     * Breasts
         * [[Buffalo-Chicken-Dip]]
         * [[Chicken-Black-Bean-Soup]]
+    * Thighs
+        * [[Grilled-Chicken-Thighs]]
     * Casseroles
         * [[Greek-Chicken-Casserole]]
     * Wings
@@ -24,12 +26,15 @@
         * [[Boiled-Shrimp]]
         * [[Shrimp-Scampi]]
 * Pork
+    * Chops
+        * [[Pan-Seared-Pork-Chops]]
 * Sides
     * [[Deviled-Jalapeno-Poppers]]
 * Baking
     * Breads
         * [[Banana-Bread]]
 * Sauces
+    * [[Asada]]
     * [[Lemon-Dill-Cream-Sauce]]
 * Drinks
     * [[Irish-Coffee]]

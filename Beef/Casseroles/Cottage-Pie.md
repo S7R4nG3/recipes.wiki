@@ -39,7 +39,7 @@ Regardless, its a personal work-week favorite...
 2. Add ground beef to pan, leave it untouched for 3-5min to fully brown on one side.
 3. Flip ground beef to brown on other side.
 4. Break up ground beef and continue cooking until all water has evaporated.
-5. Remove beef from pan, and add onion + celery + carrots, add a sprinkle of salt to speed up the cooking.
+5. Remove beef from pan, and add onion + celery + carrots, add a sprinkle of kosher salt to speed up the cooking.
 6. Sweat the veggies and use a spoon/spatula to remove the fond off the bottom of the pan.
 7. Cook veggies until water has been removed and beginning to brown.
 8. Pour another glass of wine...thats for you...
@@ -49,7 +49,7 @@ Regardless, its a personal work-week favorite...
 12. Sprinkle flour on top of mixture, stir to combine.
 13. Add generous glass of wine and beef stock to beef mixture and deglaze bottom of pan.
 14. Pour another glass of wine...cause what else are you doing?
-15. Add 5-6 dashes of Worchestershire sauce, soy sauce, dried thyme and sage, and season with salt + pepper to taste.
+15. Add 5-6 dashes of Worchestershire sauce, soy sauce, dried thyme and sage, and season with kosher salt + pepper to taste.
 16. Reduce mixture until thickened, and add to casserole dish - set aside to cool completely.
 
 Note:

@@ -40,7 +40,7 @@ Its filling and tasty and can be made in a single pot.
 1. Set sous vide to 149F for 2h.
 2. Add chicken to ziplock bag and drop into sous vide to cook.
 3. Preheat stock pot on high with a splash of neutral cooking oil.
-4. Add diced onion, celery, carrots, and bell pepper to pot with a sprinkle of salt.
+4. Add diced onion, celery, carrots, and bell pepper to pot with a sprinkle of kosher salt.
 5. Cook veggies until water is removed, and roast until beginning to brown and forming fond on bottom of pot.
 6. Add minced garlic to veggies and cook until fragrant.
 7. Add the drained/rinsed 2 cans of black beans and stir to combine.
@@ -49,7 +49,7 @@ Its filling and tasty and can be made in a single pot.
 10. Set lid on soup and bring to a simmer.
 11. Drain and rinse remaining 2 cans of black beans in strainer, set aside.
 12. Once simmering, reduce heat to low and blend soup with immersion blender until smooth.
-13. Add remaining black beans after blending and season with salt + pepper + red wine vinegar to taste.
+13. Add remaining black beans after blending and season with kosher salt + pepper + red wine vinegar to taste.
 14. Set stove to lowest heat and add lid to finish preparing chicken.
 15. Once chicken is fully cooked, remove from ziplock bag and shred using forks.
 16. Add shredded chicken to soup and stir to combine.

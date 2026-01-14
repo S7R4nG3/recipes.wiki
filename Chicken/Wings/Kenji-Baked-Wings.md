@@ -5,7 +5,7 @@ All credit for this recipe belongs to [J Kenji Lopez-Alt](https://www.seriouseat
 - Chicken Wings (as many as you want or your oven will hold - air-chilled crisp the best)
 - Seasoning for wings (if desired)
 - Per Pound of chicken:
-    - 1 teaspoon salt
+    - 1 teaspoon kosher salt
     - 1 teaspoon baking powder
     - 1 teaspoon cornstarch
 - Anti-Stick Cooking Spray (like Pam)

@@ -5,4 +5,5 @@
 * [[Sides]]
 * [[Baking]]
 * [[Sauces]]
+* [[Soups]]
 * [[Drinks]]

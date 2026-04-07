@@ -1,5 +1,5 @@
 A list of my recipes for various sides!
 
 * [[Deviled-Jalapeno-Poppers]]
-* [[HeavyTeach-Pickled-Eggs]]
+* [[HeavyTech-Pickled-Eggs]]
 * [[Irenes-Thanksgiving-Dressing]]

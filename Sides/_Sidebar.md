@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Deviled-Jalapeno-Poppers]]
-* [[HeavyTeach-Pickled-Eggs]]
+* [[HeavyTech-Pickled-Eggs]]
 * [[Irenes-Thanksgiving-Dressing]]

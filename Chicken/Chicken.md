@@ -5,6 +5,7 @@ A grouping of all my chicken recipes arranged by cut and preparation.
     * [[Chicken-Black-Bean-Soup]]
 * Thighs
     * [[Grilled-Chicken-Thighs]]
+    * [[Butter-Chicken]]
 * Casseroles
     * [[Greek-Chicken-Casserole]]
 * Wings

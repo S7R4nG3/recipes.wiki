@@ -5,6 +5,7 @@
 * Thighs
     * [[Grilled-Chicken-Thighs]]
 * Casseroles
+    * [[Chicken-Pot-Pie-Casserole]]
     * [[Greek-Chicken-Casserole]]
 * Wings
     * [[Kenji-Baked-Wings]]

@@ -7,6 +7,7 @@ A grouping of all my chicken recipes arranged by cut and preparation.
     * [[Grilled-Chicken-Thighs]]
     * [[Butter-Chicken]]
 * Casseroles
+    * [[Chicken-Pot-Pie-Casserole]]
     * [[Greek-Chicken-Casserole]]
 * Wings
     * [[Kenji-Baked-Wings]]

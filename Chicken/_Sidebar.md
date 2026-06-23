@@ -8,5 +8,6 @@
 * Casseroles
     * [[Chicken-Pot-Pie-Casserole]]
     * [[Greek-Chicken-Casserole]]
+    * [[Chicken-and-Rice-Casserole]]
 * Wings
     * [[Kenji-Baked-Wings]]

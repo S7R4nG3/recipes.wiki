@@ -9,5 +9,6 @@ A grouping of all my chicken recipes arranged by cut and preparation.
 * Casseroles
     * [[Chicken-Pot-Pie-Casserole]]
     * [[Greek-Chicken-Casserole]]
+    * [[Chicken-and-Rice-Casserole]]
 * Wings
     * [[Kenji-Baked-Wings]]

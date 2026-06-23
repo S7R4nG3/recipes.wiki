@@ -2,6 +2,7 @@
 * Salmon
     * [[Salmon-Jerky]]
     * [[Salmon-Gravlax]]
+    * [[Smoked-Salmon]]
 * Scallops
     * [[Pan-Seared-Scallops]]
 * Shrimp

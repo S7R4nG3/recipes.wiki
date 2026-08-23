@@ -56,3 +56,8 @@ Nonetheless, its a really good recipe and even if you don't use the filling to m
 19. Remove from the stove and allow them ~20min to cook.
 20. Shovel that shit in your face!
 
+
+NOTE: 
+
+- When making this I still had about 2-3 pies worth of extra filling left over, it serves great over rice, so I tossed it in a bowl in the fridge and I fixed a cup of long grain white rice and we ate that after we finished all the pies.
+

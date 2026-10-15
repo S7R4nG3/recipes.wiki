@@ -4,5 +4,7 @@
 * Butt
     * [[Pickled-Pork]]
     * [[Red-Beans-and-Rice]]
+* Casseroles
+    * [[Rigatoni-With-Italian-Sausage]]
 * Chops
     * [[Pan-Seared-Pork-Chops]]

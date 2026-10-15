@@ -5,5 +5,7 @@ A group of my pork recipes by cut and preparation.
 * Butt
     * [[Pickled-Pork]]
     * [[Red-Beans-and-Rice]]
+* Casseroles
+    * [[Rigatoni-With-Italian-Sausage]]
 * Chops
     * [[Pan-Seared-Pork-Chops]]

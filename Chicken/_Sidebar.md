@@ -4,6 +4,7 @@
     * [[Chicken-Black-Bean-Soup]]
 * Thighs
     * [[Grilled-Chicken-Thighs]]
+    * [[Grilled-Chicken-Sandwiches]]
     * [[Butter-Chicken]]
 * Casseroles
     * [[Chicken-Pot-Pie-Casserole]]

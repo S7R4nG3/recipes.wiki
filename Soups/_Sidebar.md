@@ -1,3 +1,5 @@
 * [[Home]]
+* [[Beef-Stew]]
+* [[Black-Bean-Soup]]
 * [[Gumbo]]
 * [[Miso-Soup]]

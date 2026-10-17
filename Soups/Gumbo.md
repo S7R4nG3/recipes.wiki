@@ -13,7 +13,6 @@ Your milage may vary...
 ## Materials
 
 - heavy dutch oven
-- sautee pan
 
 ## Ingredients
 
@@ -38,7 +37,7 @@ Your milage may vary...
 1. Dice your onion, celery and bell pepper.
 2. Peel your garlic, don't smash it, we're going to do that while we cook.
 3. Slice the andouille sausage in roughly 1/4 in. slices.
-4. Preheat your sautee pan on high heat, splash a little high-temp oil in the pan and drop in the chicken thighs - allow them to brown nicely before flipping, prioritizing browning over thoroughly cooking the thighs. Once browned, remove from heat and set aside (keep everything in the pan).
+4. Preheat your dutch oven on high heat, splash a little high-temp oil in the pan and drop in the chicken thighs - allow them to brown nicely before flipping, prioritizing browning over thoroughly cooking the thighs. Once browned, remove from heat and set aside (keep everything in the pan).
 
 Note: 
 

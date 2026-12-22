@@ -21,3 +21,4 @@ If using this with pork chops or other protein, I like to brown the protein in t
 5. Add splashes of lemon juice to balance sweetness of cream.
 6. Add kosher salt + pepper to taste.
 7. Remove from heat and add dill stirring to combine.
+8. Shovel that shit on your food.

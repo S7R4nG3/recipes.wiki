@@ -29,5 +29,6 @@ It takes only a handful of ingredients but man it just hits the spot!
 4. Season with salt + pepper.
 5. Blend until smooth.
 6. Marinade your protein for 4-8h.
+7. Shovel that shit on your food.
 
 
